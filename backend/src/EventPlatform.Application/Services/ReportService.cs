@@ -18,6 +18,7 @@ public sealed class ReportService(IAppDbContext db) : IReportService
         var today = DateOnly.FromDateTime(DateTime.UtcNow);
 
         var events = await db.Events.AsNoTracking()
+            .AsSplitQuery()
             .Include(e => e.Organization)
             .Include(e => e.TicketCategories)
             .Include(e => e.Registrations)
@@ -26,6 +27,7 @@ public sealed class ReportService(IAppDbContext db) : IReportService
             .ToListAsync(cancellationToken);
 
         var recentRegistrations = await db.Registrations.AsNoTracking()
+            .AsSplitQuery()
             .Include(r => r.Event)
             .Include(r => r.Tickets).ThenInclude(t => t.TicketCategory)
             .Include(r => r.FieldValues)
@@ -81,6 +83,7 @@ public sealed class ReportService(IAppDbContext db) : IReportService
     public async Task<ReportsOverviewDto> GetReportsOverviewAsync(Guid organizationId, Guid? eventId, CancellationToken cancellationToken = default)
     {
         var eventsQuery = db.Events.AsNoTracking()
+            .AsSplitQuery()
             .Include(e => e.TicketCategories)
             .Include(e => e.Registrations).ThenInclude(r => r.Tickets)
             .Where(e => e.OrganizationId == organizationId);

@@ -127,10 +127,13 @@ cp .env.example .env
 ```bash
 dotnet restore backend/EventManagementPlatform.slnx
 dotnet ef database update --project backend/src/EventPlatform.Infrastructure --startup-project backend/src/EventPlatform.API
-dotnet run --project backend/src/EventPlatform.API
+dotnet run --project backend/src/EventPlatform.API --launch-profile http
 ```
+*(Alternatively, you can initialize the database manually using [database/schema.sql](database/schema.sql) and then run `dotnet run --project backend/src/EventPlatform.API --launch-profile http`.)*
+
 - API runs at `http://localhost:5000`
-- Swagger UI runs at `http://localhost:5000/swagger` (in Development)
+- Swagger UI runs at `http://localhost:5000/swagger/index.html` (or `http://localhost:5000/swagger` in Development)
+- OpenAPI JSON runs at `http://localhost:5000/swagger/v1/swagger.json`
 
 ### 3. Run Frontend
 ```bash
@@ -163,7 +166,7 @@ dotnet test backend/EventManagementPlatform.slnx
 
 ## API Documentation
 
-Interactive OpenAPI/Swagger documentation is available at `/swagger` when running in Development mode.
+Interactive OpenAPI/Swagger UI documentation is available at `http://localhost:5000/swagger` (OpenAPI spec at `http://localhost:5000/swagger/v1/swagger.json`) when running in Development mode, with JWT Bearer **Authorize** support enabled.
 
 Key endpoints:
 - `POST /api/auth/register`, `POST /api/auth/login`, `POST /api/auth/forgot-password`, `POST /api/auth/reset-password`
@@ -187,6 +190,18 @@ When `Seed:EnableDemoData=true` in Development:
 - **Organization Admin:** `demo@addonshareware.test` / `DemoOrg@123!`
   - Pre-seeded published event URL: `http://localhost:5173/events/annual-tech-conference-2026`
 - **Platform Admin (Bonus):** `admin@eventplatform.test` / `Admin@123!`
+
+---
+
+## Screenshots & Demo Video
+
+Add application screenshots and your 3–5 minute walkthrough video link prior to final submission:
+
+- **Organization Dashboard & Analytics:** *(Add screenshot in `docs/screenshots/dashboard.png`)*
+- **Landing Page Builder & Live Preview:** *(Add screenshot in `docs/screenshots/landing-page-builder.png`)*
+- **Dynamic Registration Form Builder:** *(Add screenshot in `docs/screenshots/form-builder.png`)*
+- **Public Event Landing Page & QR Pass:** *(Add screenshot in `docs/screenshots/public-event.png`)*
+- **Walkthrough Video (Loom / Unlisted YouTube):** *(Add URL before submitting)*
 
 ---
 

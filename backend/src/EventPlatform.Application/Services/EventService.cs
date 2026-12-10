@@ -34,6 +34,7 @@ public sealed class EventService(
         CancellationToken cancellationToken = default)
     {
         var query = db.Events.AsNoTracking()
+            .AsSplitQuery()
             .Include(e => e.Organization)
             .Include(e => e.TicketCategories)
             .Include(e => e.Registrations)
@@ -67,6 +68,7 @@ public sealed class EventService(
     public async Task<EventDto> GetEventByIdAsync(Guid organizationId, Guid eventId, CancellationToken cancellationToken = default)
     {
         var ev = await db.Events.AsNoTracking()
+            .AsSplitQuery()
             .Include(e => e.Organization)
             .Include(e => e.TicketCategories)
             .Include(e => e.Registrations)
@@ -149,6 +151,7 @@ public sealed class EventService(
         ValidateEventDates(request);
 
         var ev = await db.Events
+            .AsSplitQuery()
             .Include(e => e.Organization)
             .Include(e => e.TicketCategories)
             .Include(e => e.Registrations)
@@ -204,6 +207,7 @@ public sealed class EventService(
         CancellationToken cancellationToken = default)
     {
         var ev = await db.Events
+            .AsSplitQuery()
             .Include(e => e.Organization)
             .Include(e => e.TicketCategories)
             .Include(e => e.Registrations)

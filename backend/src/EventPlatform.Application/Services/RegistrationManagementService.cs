@@ -71,6 +71,7 @@ public sealed class RegistrationManagementService(IAppDbContext db) : IRegistrat
     public async Task<RegistrationDto> GetByIdAsync(Guid organizationId, Guid registrationId, CancellationToken cancellationToken = default)
     {
         var reg = await db.Registrations.AsNoTracking()
+            .AsSplitQuery()
             .Include(r => r.Event)
             .Include(r => r.Tickets).ThenInclude(t => t.TicketCategory)
             .Include(r => r.FieldValues)
@@ -92,6 +93,7 @@ public sealed class RegistrationManagementService(IAppDbContext db) : IRegistrat
         }
 
         var reg = await db.Registrations
+            .AsSplitQuery()
             .Include(r => r.Event)
             .Include(r => r.Tickets).ThenInclude(t => t.TicketCategory)
             .Include(r => r.FieldValues)
@@ -113,6 +115,7 @@ public sealed class RegistrationManagementService(IAppDbContext db) : IRegistrat
         await using var tx = await db.BeginSerializableTransactionAsync(cancellationToken);
 
         var reg = await db.Registrations
+            .AsSplitQuery()
             .Include(r => r.Event)
             .Include(r => r.Tickets).ThenInclude(t => t.TicketCategory)
             .Include(r => r.FieldValues)
@@ -211,6 +214,7 @@ public sealed class RegistrationManagementService(IAppDbContext db) : IRegistrat
         DateOnly? toDate)
     {
         var query = db.Registrations.AsNoTracking()
+            .AsSplitQuery()
             .Include(r => r.Event)
             .Include(r => r.Tickets).ThenInclude(t => t.TicketCategory)
             .Include(r => r.FieldValues)

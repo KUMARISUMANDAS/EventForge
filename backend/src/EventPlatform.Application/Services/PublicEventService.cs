@@ -25,6 +25,7 @@ public sealed partial class PublicEventService(
     public async Task<PublicEventDetailDto> GetPublicEventBySlugAsync(string slug, CancellationToken cancellationToken = default)
     {
         var ev = await db.Events.AsNoTracking()
+            .AsSplitQuery()
             .Include(e => e.Organization)
             .Include(e => e.LandingPage)
             .Include(e => e.FormFields)
@@ -39,6 +40,7 @@ public sealed partial class PublicEventService(
     public async Task<PublicEventDetailDto> GetPreviewByEventIdAsync(Guid organizationId, Guid eventId, CancellationToken cancellationToken = default)
     {
         var ev = await db.Events.AsNoTracking()
+            .AsSplitQuery()
             .Include(e => e.Organization)
             .Include(e => e.LandingPage)
             .Include(e => e.FormFields)
@@ -59,6 +61,7 @@ public sealed partial class PublicEventService(
         await using var tx = await db.BeginSerializableTransactionAsync(cancellationToken);
 
         var ev = await db.Events
+            .AsSplitQuery()
             .Include(e => e.Organization)
             .Include(e => e.FormFields)
             .Include(e => e.TicketCategories)
@@ -172,6 +175,7 @@ public sealed partial class PublicEventService(
     public async Task<RegistrationDto> GetConfirmationAsync(string slug, string referenceNumber, CancellationToken cancellationToken = default)
     {
         var reg = await db.Registrations.AsNoTracking()
+            .AsSplitQuery()
             .Include(r => r.Event)
             .Include(r => r.Tickets).ThenInclude(t => t.TicketCategory)
             .Include(r => r.FieldValues)
