@@ -135,8 +135,9 @@ public sealed class EventService(
         db.Events.Add(ev);
         await db.SaveChangesAsync(cancellationToken);
 
-        ev.Organization = org;
-        return MapToDto(ev);
+        var dto = MapToDto(ev);
+        dto.OrganizationName = org.Name;
+        return dto;
     }
 
     public async Task<EventDto> UpdateEventAsync(
