@@ -17,6 +17,9 @@ TestResults/
 .env.*.local
 appsettings.Production.json
 appsettings.Local.json
+*.pfx
+*.pem
+*.key
 backend/src/EventPlatform.API/wwwroot/uploads/*
 !backend/src/EventPlatform.API/wwwroot/uploads/.gitkeep
 
@@ -35,4 +38,5 @@ Thumbs.db
 *.log
 *.mdf
 *.ldf
+*.bak
 .github/modernize/

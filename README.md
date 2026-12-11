@@ -14,8 +14,9 @@ A full-stack, multi-tenant SaaS Event Management & Registration Platform built w
 6. [Environment Configuration](#environment-configuration)
 7. [API Documentation](#api-documentation)
 8. [Demo Credentials](#demo-credentials)
-9. [Assumptions & Known Limitations](#assumptions--known-limitations)
-10. [Deployment Guide](#deployment-guide)
+9. [Screenshots & Demo Video](#screenshots--demo-video)
+10. [Assumptions & Known Limitations](#assumptions--known-limitations)
+11. [Deployment Guide](#deployment-guide)
 
 ---
 
@@ -195,13 +196,18 @@ When `Seed:EnableDemoData=true` in Development:
 
 ## Screenshots & Demo Video
 
-Add application screenshots and your 3–5 minute walkthrough video link prior to final submission:
+Capture the following screenshots manually into `docs/screenshots/` before pushing and submitting (placeholders below; replace with `![Alt](docs/screenshots/<file>.png)` once captured):
 
-- **Organization Dashboard & Analytics:** *(Add screenshot in `docs/screenshots/dashboard.png`)*
-- **Landing Page Builder & Live Preview:** *(Add screenshot in `docs/screenshots/landing-page-builder.png`)*
-- **Dynamic Registration Form Builder:** *(Add screenshot in `docs/screenshots/form-builder.png`)*
-- **Public Event Landing Page & QR Pass:** *(Add screenshot in `docs/screenshots/public-event.png`)*
-- **Walkthrough Video (Loom / Unlisted YouTube):** *(Add URL before submitting)*
+- **Login Page:** `docs/screenshots/01-login-page.png` *(Pending manual capture)*
+- **Organization Dashboard:** `docs/screenshots/02-organization-dashboard.png` *(Pending manual capture)*
+- **Event Management:** `docs/screenshots/03-event-management.png` *(Pending manual capture)*
+- **Event Landing Page Builder:** `docs/screenshots/04-landing-page-builder.png` *(Pending manual capture)*
+- **Dynamic Registration Form Builder:** `docs/screenshots/05-dynamic-registration-form.png` *(Pending manual capture)*
+- **Public Event Landing Page:** `docs/screenshots/06-public-event-landing-page.png` *(Pending manual capture)*
+- **Registration Confirmation & QR Pass:** `docs/screenshots/07-registration-confirmation.png` *(Pending manual capture)*
+- **Attendee Management:** `docs/screenshots/08-attendee-management.png` *(Pending manual capture)*
+- **Reports Dashboard:** `docs/screenshots/09-reports-dashboard.png` *(Pending manual capture)*
+- **Walkthrough Video (3–5 min Loom / Unlisted YouTube):** *(Add link before submitting)*
 
 ---
 
