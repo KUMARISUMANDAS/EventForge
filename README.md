@@ -230,7 +230,7 @@ All application screenshots are stored in `docs/screenshots/`:
 
 ## Demo Video
 
-- **3–5 Minute Walkthrough Video (Loom / Unlisted YouTube):** *(Placeholder — add your recorded demo video URL here before final submission)*
+- **3–5 Minute Walkthrough Video:** [Watch EventForge Demo Video](https://drive.google.com/file/d/1yH-a8ONZwd71sd7lJ2mKT_9kga-FjN8L/view?usp=sharing)
 
 ---
 
