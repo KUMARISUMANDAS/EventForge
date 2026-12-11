@@ -14,9 +14,10 @@ A full-stack, multi-tenant SaaS Event Management & Registration Platform built w
 6. [Environment Configuration](#environment-configuration)
 7. [API Documentation](#api-documentation)
 8. [Demo Credentials](#demo-credentials)
-9. [Screenshots & Demo Video](#screenshots--demo-video)
-10. [Assumptions & Known Limitations](#assumptions--known-limitations)
-11. [Deployment Guide](#deployment-guide)
+9. [Screenshots](#screenshots)
+10. [Demo Video](#demo-video)
+11. [Assumptions & Known Limitations](#assumptions--known-limitations)
+12. [Deployment Guide](#deployment-guide)
 
 ---
 
@@ -194,20 +195,42 @@ When `Seed:EnableDemoData=true` in Development:
 
 ---
 
-## Screenshots & Demo Video
+## Screenshots
 
-Capture the following screenshots manually into `docs/screenshots/` before pushing and submitting (placeholders below; replace with `![Alt](docs/screenshots/<file>.png)` once captured):
+All application screenshots are stored in `docs/screenshots/`:
 
-- **Login Page:** `docs/screenshots/01-login-page.png` *(Pending manual capture)*
-- **Organization Dashboard:** `docs/screenshots/02-organization-dashboard.png` *(Pending manual capture)*
-- **Event Management:** `docs/screenshots/03-event-management.png` *(Pending manual capture)*
-- **Event Landing Page Builder:** `docs/screenshots/04-landing-page-builder.png` *(Pending manual capture)*
-- **Dynamic Registration Form Builder:** `docs/screenshots/05-dynamic-registration-form.png` *(Pending manual capture)*
-- **Public Event Landing Page:** `docs/screenshots/06-public-event-landing-page.png` *(Pending manual capture)*
-- **Registration Confirmation & QR Pass:** `docs/screenshots/07-registration-confirmation.png` *(Pending manual capture)*
-- **Attendee Management:** `docs/screenshots/08-attendee-management.png` *(Pending manual capture)*
-- **Reports Dashboard:** `docs/screenshots/09-reports-dashboard.png` *(Pending manual capture)*
-- **Walkthrough Video (3–5 min Loom / Unlisted YouTube):** *(Add link before submitting)*
+### 1. Login Page (`docs/screenshots/01-login-page.png`)
+![Login Page](docs/screenshots/01-login-page.png)
+
+### 2. Organization Dashboard (`docs/screenshots/02-organization-dashboard.png`)
+![Organization Dashboard](docs/screenshots/02-organization-dashboard.png)
+
+### 3. Event Management (`docs/screenshots/03-event-management.png`)
+![Event Management](docs/screenshots/03-event-management.png)
+
+### 4. Event Landing Page Builder (`docs/screenshots/04-landing-page-builder.png`)
+![Event Landing Page Builder](docs/screenshots/04-landing-page-builder.png)
+
+### 5. Dynamic Registration Form Builder (`docs/screenshots/05-dynamic-registration-form.png`)
+![Dynamic Registration Form Builder](docs/screenshots/05-dynamic-registration-form.png)
+
+### 6. Public Event Landing Page (`docs/screenshots/06-public-event-landing-page.png`)
+![Public Event Landing Page](docs/screenshots/06-public-event-landing-page.png)
+
+### 7. Registration Confirmation & QR Pass (`docs/screenshots/07-registration-confirmation.png`)
+![Registration Confirmation](docs/screenshots/07-registration-confirmation.png)
+
+### 8. Attendee Management (`docs/screenshots/08-attendee-management.png`)
+![Attendee Management](docs/screenshots/08-attendee-management.png)
+
+### 9. Reports Dashboard (`docs/screenshots/09-reports-dashboard.png`)
+![Reports Dashboard](docs/screenshots/09-reports-dashboard.png)
+
+---
+
+## Demo Video
+
+- **3–5 Minute Walkthrough Video (Loom / Unlisted YouTube):** *(Placeholder — add your recorded demo video URL here before final submission)*
 
 ---
 
